@@ -1,0 +1,11 @@
+Chess piece images
+Colin M. L. Burnett, via Wikimedia Commons. Rasterized PNG thumbnails of the Chess_*t45.svg set.
+Source: https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces
+License: Creative Commons Attribution-ShareAlike 3.0 Unported, https://creativecommons.org/licenses/by-sa/3.0/
+
+Chess sounds
+Original MP3 files downloaded from the Chess.com URLs supplied by the project owner. WAV copies were converted to mono 44.1 kHz PCM for Pygame.
+move.wav from move-self.mp3: https://images.chesscomfiles.com/chess-themes/sounds/_MP3_/default/move-self.mp3
+capture.wav from capture.mp3: https://images.chesscomfiles.com/chess-themes/sounds/_MP3_/default/capture.mp3
+notify.wav from notify.mp3: https://images.chesscomfiles.com/chess-themes/sounds/_MP3_/default/notify.mp3
+Reuse terms for these sounds have not been verified.
